@@ -1,0 +1,12 @@
+@charset "UTF-8";
+@import url("webfonts/CloisterBlack/stylesheet.css");
+@import url("webfonts/CloisterBlack/stylesheet.css");
+/* CSS Document */
+
+body h1 {
+    font-family: CloisterBlack;
+}
+body {
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    color: #FFFFFF;
+}
